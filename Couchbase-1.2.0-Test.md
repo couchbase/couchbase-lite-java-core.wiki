@@ -2,8 +2,8 @@
 ### Android (real device)
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption
 -------- | -------- | -------- | -------- | -------- | -------- | --------
-Nexus 9 (arm 64bit) |  |  |  |  |  |
-Nexus 6 (arm) |  |  |  |  |  |
+Nexus 9 (64bit) |  |  |  |  |  |
+Nexus 6 |  |  |  |  |  |
 Samsung S3 |  |  |  |  |  |
 
 ### Android (emulator)
