@@ -1,1 +1,1 @@
-Welcome to the couchbase-lite-java-core wiki!
+[[Couchbase-1.2.0-Test]]
