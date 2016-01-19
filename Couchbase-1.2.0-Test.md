@@ -18,7 +18,7 @@ Android 4.1.2 (API 16) |  |  |  |  |
 ### Java
 Platform | Custom SQLite | SQLCipher | ForestDB 
 -------- | -------- | -------- | -------- | -------- | -------- 
-OSX 64bit (Yosemite) | PASS |  |PASS  |  
+OSX 64bit (Yosemite) | PASS | PASS | PASS  |  
 Linux (Ubuntu 64bit) |  |  |  |  
 Windows 64bit |   |  |  |  
 
