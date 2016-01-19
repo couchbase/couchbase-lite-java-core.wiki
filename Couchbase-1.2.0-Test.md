@@ -2,7 +2,7 @@
 ### Android (real device)
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | Notes
 -------- | -------- | -------- | -------- | -------- | -------- 
-Nexus 9 (Android 6.0.1 / 64bit / tablet) | PASS |  |  | PASS | Once test became bad state, needs to delete test app from device. It seems old db files might causes problem.
+Nexus 9 (Android 6.0.1 / 64bit / tablet) | PASS | PASS |  | PASS | Once test became bad state, needs to delete test app from device. It seems old db files might causes problem.
 Nexus 6 (Android 6.0.1) | PASS | PASS | PASS | PASS |    
 Nexus 5x (64bit) |  |  |  |  |    
 Nexus 4 |  |  |  |  |    
