@@ -16,11 +16,11 @@ Android 4.4.2 (API 19) |  |  |  |  |  |
 Android 4.1.2 (API 16) |  |  |  |  |  |
 
 ### Java
-Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption
+Platform | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption
 -------- | -------- | -------- | -------- | -------- | -------- | --------
-OSX |  |  |  |  |  |
-Linux (Ubuntu) |  |  |  |  |  |
-Windows 64bit |  |  |  |  |  |
+OSX 64bit (Yosemite) | PASS |  |PASS  |  |
+Linux (Ubuntu 64bit) |  |  |  |  |
+Windows 64bit |   |  |  |  |
 
 ## ToDo Lite Test
 ### Android
