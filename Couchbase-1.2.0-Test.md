@@ -2,7 +2,7 @@
 ### Android (real device)
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | Notes
 -------- | -------- | -------- | -------- | -------- | -------- 
-Nexus 9 (64bit/tablet) | |  |  | NG see Notes |  DatabaseTest.testGetActiveReplications(), ManagerTest.testClose(), RouterTest.testCallReplicateTwice(), RouterTest.testPullReplicate(), RouterTest.testPushReplicate(), BulkDownloaderTest.testErrorHandling() tests intermittently fails
+Nexus 9 (64bit/tablet) | |  |  | PASS (Conditional see Notes) |  Each test run requires delete test app. It seems old db files might causes problem.
 Nexus 6 | PASS | PASS | PASS | PASS |    
 Nexus 5x (64bit) |  |  |  |  |    
 Nexus 4 |  |  |  |  |    
