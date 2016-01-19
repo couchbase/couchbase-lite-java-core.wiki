@@ -2,7 +2,7 @@
 ### Android (real device)
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | Notes
 -------- | -------- | -------- | -------- | -------- | -------- 
-Nexus 9 (64bit/tablet) | PASS |  |  | PASS |  testGoOfflinePusher, testGetActiveReplications intermittently fails
+Nexus 9 (64bit/tablet) | |  |  | DatabaseTest.testGetActiveReplications intermittently fails |  
 Nexus 6 | PASS | PASS | PASS | PASS |    
 Nexus 5x (64bit) |  |  |  |  |    
 Nexus 4 |  |  |  |  |    
