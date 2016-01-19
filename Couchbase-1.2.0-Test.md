@@ -3,7 +3,7 @@
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | Notes
 -------- | -------- | -------- | -------- | -------- | -------- 
 Nexus 9 (64bit/tablet) | PASS |  |  | PASS |  testGoOfflinePusher intermittently fails
-Nexus 6 | PASS |  |  | PASS |    |  
+Nexus 6 | PASS | PASS |  | PASS |    |  
 Nexus 5x (64bit) |  |  |  |  |    |  
 Nexus 4 |  |  |  |  |    |  
 Samsung S3 |  |  |  |  |    |  
