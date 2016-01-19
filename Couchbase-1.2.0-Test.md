@@ -7,7 +7,7 @@ Nexus 6 (Android 6.0.1) | PASS | PASS | PASS | PASS |
 Nexus 5x (64bit) |  |  |  |  |    
 Nexus 4 |  |  |  |  |    
 Samsung S3 (Android 4.1.2) |  |  |  |  |   
-
+Motorola Xoom (Android 4.1.2) |  |  |  |  |   
 - Note: Device's sleep mode tends to make test fails 
 
 ### Android (emulator)
