@@ -11,11 +11,11 @@ Samsung S3 |  |  |  |  |
 - Note: Device's sleep mode tends to make test fails 
 
 ### Android (emulator)
-Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB 
+Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB  | Notes
 -------- | -------- | -------- | -------- | -------- | -------- 
-Android 6.0   (API 23/ARMv7a) |  |  |  |  |  
+Android 6.0   (API 23/ARMv7a) |  |  |  |  |  |  
 Android 6.0   (API 23/x86) | PASS | PASS | PASS | PASS |  
-Android 6.0   (API 23/x86_64) |  |  |  |  |  
+Android 6.0   (API 23/x86_64) | PASS |  |  | RouterTest.testDatabase() fails |  
 Android 5.1.1 (API 22/ARMv7a) |  |  |  |  |  
 Android 5.0.1 (API 21/ARMv7a) |  |  |  |  |  
 Android 4.4.2 (API 19/ARMv7a) |  |  |  |  |  
