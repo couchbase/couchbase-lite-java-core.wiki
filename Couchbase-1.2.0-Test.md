@@ -6,7 +6,9 @@ Nexus 9 (64bit/tablet) | PASS |  |  | PASS |  testGoOfflinePusher intermittently
 Nexus 6 | PASS | PASS | PASS | PASS |    
 Nexus 5x (64bit) |  |  |  |  |    
 Nexus 4 |  |  |  |  |    
-Samsung S3 |  |  |  |  |    
+Samsung S3 |  |  |  |  |   
+
+- Note: Device's sleep mode tends to make test fails 
 
 ### Android (emulator)
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB 
