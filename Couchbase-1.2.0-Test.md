@@ -14,7 +14,7 @@ Samsung S3 |  |  |  |  |
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB 
 -------- | -------- | -------- | -------- | -------- | -------- 
 Android 6.0   (API 23/ARMv7a) |  |  |  |  |  
-Android 6.0   (API 23/x86) |  |  |  |  |  
+Android 6.0   (API 23/x86) | PASS |  |  | PASS |  
 Android 6.0   (API 23/x86_64) |  |  |  |  |  
 Android 5.1.1 (API 22/ARMv7a) |  |  |  |  |  
 Android 5.0.1 (API 21/ARMv7a) |  |  |  |  |  
