@@ -2,8 +2,10 @@
 ### Android (real device)
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | Notes
 -------- | -------- | -------- | -------- | -------- | -------- 
-Nexus 9 (64bit) | PASS |  |  | PASS |  testGoOfflinePusher intermittently fails
+Nexus 9 (64bit/tablet) | PASS |  |  | PASS |  testGoOfflinePusher intermittently fails
 Nexus 6 |  |  |  |  |    |  
+Nexus 5x (64bit) |  |  |  |  |    |  
+Nexus 4 |  |  |  |  |    |  
 Samsung S3 |  |  |  |  |    |  
 
 ### Android (emulator)
