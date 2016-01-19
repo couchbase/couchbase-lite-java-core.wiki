@@ -1,10 +1,10 @@
 ## Unit Test
 ### Android (real device)
-Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB 
+Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | Notes
 -------- | -------- | -------- | -------- | -------- | -------- 
-Nexus 9 (64bit) |  |  |  |  |  
-Nexus 6 |  |  |  |  |  
-Samsung S3 |  |  |  |  |  
+Nexus 9 (64bit) | PASS |  |  | PASS |  testGoOfflinePusher intermittently fails
+Nexus 6 |  |  |  |  |    |  
+Samsung S3 |  |  |  |  |    |  
 
 ### Android (emulator)
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB 
