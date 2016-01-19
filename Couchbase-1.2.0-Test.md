@@ -11,11 +11,13 @@ Samsung S3 |  |  |  |  |    |
 ### Android (emulator)
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB 
 -------- | -------- | -------- | -------- | -------- | -------- 
-Android 6.0   (API 23) |  |  |  |  |  
-Android 5.1.1 (API 22) |  |  |  |  |  
-Android 5.0.1 (API 21) |  |  |  |  |  
-Android 4.4.2 (API 19) |  |  |  |  |  
-Android 4.1.2 (API 16) |  |  |  |  |  
+Android 6.0   (API 23/ARMv7a) |  |  |  |  |  
+Android 5.1.1 (API 22/ARMv7a) |  |  |  |  |  
+Android 5.0.1 (API 21/ARMv7a) |  |  |  |  |  
+Android 4.4.2 (API 19/ARMv7a) |  |  |  |  |  
+Android 4.1.2 (API 16/ARMv7a) |  |  |  |  |  
+Android 6.0   (API 23/x86) |  |  |  |  |  
+Android 4.4.2 (API 19/x86) |  |  |  |  |  
 
 ### Java
 Platform | Custom SQLite | SQLCipher | ForestDB 
