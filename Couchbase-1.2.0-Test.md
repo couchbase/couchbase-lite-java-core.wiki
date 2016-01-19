@@ -29,7 +29,7 @@ OSX 64bit (Yosemite) | PASS | PASS | PASS  |
 OSX 64bit (El Capitan) | | |  |  
 Linux (Ubuntu 64bit/15.10) | PASS | PASS | PASS |  
 Linux (Ubuntu 64bit/14.10) | PASS |  |  |  
-Windows 64bit |   |  |  |  
+Windows 64bit | PASS  |  | PASS |  JDK 1.7.0, Windows 10
 
 ## ToDo Lite Test
 ### Android
