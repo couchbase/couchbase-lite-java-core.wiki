@@ -26,7 +26,7 @@ Windows 64bit |   |  |  |
 ### Android
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB 
 -------- | -------- | -------- | -------- | -------- | -------- 
-Nexus 9 (64bit) |  |  |  |  |  
+Nexus 9 (64bit) | PASS |  |  |  |  
 Nexus 6 |  |  |  |  |  
 
 ## GrocerySync Test
