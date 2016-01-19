@@ -33,10 +33,10 @@ Windows 64bit | PASS  |  | PASS |  JDK 1.7.0, Windows 10
 
 ## ToDo Lite Test
 ### Android
-Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption
--------- | -------- | -------- | -------- | -------- | --------  | --------
-Nexus 9 (64bit) | PASS |  |  |  |    |  
-Nexus 6 |  |  |  |  |    |  
+Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption | SQLite 1.1.0
+-------- | -------- | -------- | -------- | -------- | --------  | -------- | --------
+Nexus 9 (64bit) | PASS |  |  |  |    |  | 
+Nexus 6 |  |  |  |  |    |  | 
 
 ## GrocerySync Test
 ### Android
