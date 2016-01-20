@@ -39,12 +39,21 @@ Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with 
 Nexus 9 (64bit) | PASS |  |  |  |    |  | 
 Nexus 6 |  |  |  |  |    |  | 
 
+### Database upgrade test
+Platform | SQLite 1.1 -> SQLite  1.2 | SQLite 1.1 -> ForestDB 1.2 | SQLite 1.2 -> ForestDB 1.2 | ForestDB 1.2 -> SQLite 1.2 (Not Allow) 
+-------- | -------- | -------- | -------- | -------- 
+Nexus 9 (64bit) | |  |  |  
+Nexus 6 |  |  |  |  
 
+## Android GrocerySync Test
+### Replication Test against Sync Gateway v1.2.0
+Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption | SQLite 1.1.0
+-------- | -------- | -------- | -------- | -------- | --------  | -------- | --------
+Nexus 9 (64bit) | PASS |  |  |  |    |  | 
+Nexus 6 |  |  |  |  |    |  | 
 
-
-## GrocerySync Test
-### Android
-Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption
--------- | -------- | -------- | -------- | -------- | --------  | --------
-Nexus 9 (64bit) |  |  |  |  |    |  
-Nexus 6 |  |  |  |  |    |  
+### Database upgrade test
+Platform | SQLite 1.1 -> SQLite  1.2 | SQLite 1.1 -> ForestDB 1.2 | SQLite 1.2 -> ForestDB 1.2 | ForestDB 1.2 -> SQLite 1.2 (Not Allow) 
+-------- | -------- | -------- | -------- | -------- 
+Nexus 9 (64bit) | |  |  |  
+Nexus 6 |  |  |  |  
