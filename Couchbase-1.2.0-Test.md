@@ -7,7 +7,7 @@ Nexus 6 (Android 6.0.1/API 23) | PASS | PASS | PASS | PASS |
 Nexus 5x (Android 6.0.1/API 23 / 64bit) | PASS | PASS | PASS | PASS |
 Nexus 4 (Android 5.1.1/API 22 / 32bit)|  |  |  |  | testDateFragment fails due to class cast exception from Integer to Long. Jackson reads raw date data as Integer instead of Long.
 Samsung S3 (Android 4.1.2/API 16) | PASS | PASS | PASS | PASS |   
-Motorola Xoom (Android 4.1.2/API 16) | PASS | PASS  |  |  | Run test forestdb and sqlite separately  
+Motorola Xoom (Android 4.1.2/API 16) | PASS | PASS  | PASS |  | Run test forestdb and sqlite separately  
 - Note: Device's sleep mode tends to make test fails 
 
 ### Android (emulator)
