@@ -20,7 +20,7 @@ Android 5.1.1 (API 22/ARMv7a) |  |  |  |  |
 Android 5.0.1 (API 21/ARMv7a) |  |  |  |  |  
 Android 4.4.2 (API 19/ARMv7a) | PASS | PASS | PASS | PASS |  
 Android 4.4.2 (API 19/x86) | PASS | PASS | PASS | PASS |  
-Android 4.1.2 (API 16/ARMv7a) |  |  |  | PASS | Run test per storage type separately
+Android 4.1.2 (API 16/ARMv7a) | PASS |  |  | PASS | Run test per storage type separately. It seems sqlite and forestdb test together makes test fragile
 
 ### Java
 Platform | Custom SQLite | SQLCipher | ForestDB | Notes
