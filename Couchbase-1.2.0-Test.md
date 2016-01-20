@@ -25,7 +25,7 @@ Android 4.1.2 (API 16/ARMv7a) |  |  |  |  |
 ### Java
 Platform | Custom SQLite | SQLCipher | ForestDB | Notes
 -------- | -------- | -------- | -------- | -------- 
-OSX 64bit (Yosemite) | PASS | | PASS | JDK 1.7.0
+OSX 64bit (Yosemite) | PASS | PASS | PASS | JDK 1.7.0
 OSX 64bit (El Capitan) | PASS | | PASS | JDK 1.7.0
 Linux (Ubuntu 64bit/15.10) |PASS | | PASS |  JDK 1.8.0
 Linux (Ubuntu 64bit/14.04) | PASS | PASS | PASS |  JDK 1.7.0
