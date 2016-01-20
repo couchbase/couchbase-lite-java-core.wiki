@@ -32,12 +32,15 @@ Linux (Ubuntu 64bit/14.04) | PASS | PASS | PASS |  JDK 1.7.0
 Windows 10 64 bits | PASS  | PASS | PASS |  JDK 1.7.0
 Windows Server 2012 R2 | PASS | PASS | PASS |  JDK 1.8.0 **ReplicationTest.testExcessiveCheckpointingDuringPushreplication hangs (not 100% reproducible). This test hangs frequently if sqlite and forestdb test run together. individual test mode can not cause this.**
 
-## ToDo Lite Test (against SG v1.2)
-### Android
+## Android ToDo Lite Test
+### Replication Test against Sync Gateway v1.2.0
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption | SQLite 1.1.0
 -------- | -------- | -------- | -------- | -------- | --------  | -------- | --------
 Nexus 9 (64bit) | PASS |  |  |  |    |  | 
 Nexus 6 |  |  |  |  |    |  | 
+
+
+
 
 ## GrocerySync Test
 ### Android
