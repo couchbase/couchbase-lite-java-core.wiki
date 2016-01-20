@@ -5,7 +5,7 @@ Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | Notes
 Nexus 9 (Android 6.0.1/API 23 / 64bit / tablet) | PASS | PASS | PASS | PASS | Once test became bad state, needs to delete test app from device. It seems old db files might causes problem. The problem could be caused because device enters sleep mode with no actual activity. Running test does not count.
 Nexus 6 (Android 6.0.1/API 23) | PASS | PASS | PASS | PASS |    
 Nexus 5x (Android 6.0.1/API 23 / 64bit) | PASS | PASS | PASS | PASS |
-Nexus 4 (Android 5.1.1/API 22 / 32bit)|  |  |  |  | testDateFragment fails due to class cast exception from Integer to Long. Jackson reads raw date data as Integer instead of Long.
+Nexus 4 (Android 5.1.1/API 22 / 32bit) |  |  | PASS  |  | 
 Samsung S3 (Android 4.1.2/API 16) | PASS | PASS | PASS | PASS |   
 Motorola Xoom (Android 4.1.2/API 16) | PASS | PASS  | PASS |  | Run test forestdb and sqlite separately  
 - Note: Device's sleep mode tends to make test fails 
