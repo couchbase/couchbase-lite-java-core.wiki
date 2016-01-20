@@ -26,7 +26,7 @@ Android 4.1.2 (API 16/ARMv7a) | PASS | PASS | PASS | PASS | Run test per storage
 Platform | Custom SQLite | SQLCipher | ForestDB | Notes
 -------- | -------- | -------- | -------- | -------- 
 OSX 64bit (Yosemite) | PASS | PASS | PASS | JDK 1.7.0
-OSX 64bit (El Capitan) | PASS | | PASS | JDK 1.7.0
+OSX 64bit (El Capitan) | PASS | PASS | PASS | JDK 1.7.0. testGoOffline intermittently hangs.
 Linux (Ubuntu 64bit/15.10) |PASS | PASS | PASS |  JDK 1.8.0
 Linux (Ubuntu 64bit/14.04) | PASS | PASS | PASS |  JDK 1.7.0
 Windows 10 64 bits | PASS  | PASS | PASS |  JDK 1.7.0
