@@ -16,7 +16,7 @@ Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB  | Notes
 Android 6.0   (API 23/ARMv7a) | PASS | PASS | PASS | PASS |  |  
 Android 6.0   (API 23/x86) | PASS | PASS | PASS | PASS |  
 Android 6.0   (API 23/x86_64) | PASS | PASS | PASS | PASS |  RouterTest.testDatabase() intermittently fails
-Android 5.1.1 (API 22/ARMv7a) |  |  |  | PASS |  
+Android 5.1.1 (API 22/ARMv7a) | PASS | PASS |  | PASS |  
 Android 5.0.1 (API 21/ARMv7a) | PASS | PASS | PASS | PASS |  
 Android 4.4.2 (API 19/ARMv7a) | PASS | PASS | PASS | PASS |  
 Android 4.4.2 (API 19/x86) | PASS | PASS | PASS | PASS |  
