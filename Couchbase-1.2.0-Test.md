@@ -2,7 +2,7 @@
 ### Android (real device)
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | Notes
 -------- | -------- | -------- | -------- | -------- | -------- 
-Nexus 9 (Android 6.0.1/API 23 / 64bit / tablet) | PASS | PASS | PASS | PASS | Once test became bad state, needs to delete test app from device. It seems old db files might causes problem. The problem could be caused because device enters sleep mode with no actual activity. Running test does not count.
+Nexus 9 (Android 6.0.1/API 23 / 64bit / tablet) | PASS | PASS | PASS | PASS | Tips: Once test became bad state, it needs to delete test app from device. It seems old db files might causes problem. The problem could be caused by the device enters sleep mode.
 Nexus 6 (Android 6.0.1/API 23) | PASS | PASS | PASS | PASS |    
 Nexus 5x (Android 6.0.1/API 23 / 64bit) | PASS | PASS | PASS | PASS |
 Nexus 4 (Android 5.1.1/API 22 / 32bit) | PASS | PASS | PASS  | Pending | testUserAgent hang when testing with ForestDB Engine. 
