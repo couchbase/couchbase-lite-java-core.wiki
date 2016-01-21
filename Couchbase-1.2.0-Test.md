@@ -6,7 +6,7 @@ Nexus 9 (Android 6.0.1/API 23 / 64bit / tablet) | PASS | PASS | PASS | PASS | Ti
 Nexus 6 (Android 6.0.1/API 23) | PASS | PASS | PASS | PASS |    
 Nexus 5x (Android 6.0.1/API 23 / 64bit) | PASS | PASS | PASS | PASS |
 Nexus 4 (Android 5.1.1/API 22 / 32bit) | PASS | PASS | PASS  | Pending | testUserAgent hang when testing with ForestDB Engine. 
-Samsung S3 (Android 4.1.2/API 16) | PASS | PASS | PASS | PASS |   
+Samsung S3 (Android 4.1.2/API 16) | PASS | PASS | PASS | PASS | re-run after fixing 930 
 Motorola Xoom (Android 4.1.2/API 16) | PASS | PASS  | PASS | PASS | by fixing the [issue](https://github.com/couchbase/couchbase-lite-java-core/issues/930), all test can be passed.
 - Note: Device's sleep mode tends to make test fails 
 
