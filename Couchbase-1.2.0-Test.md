@@ -46,7 +46,7 @@ Nexus 9 (64bit) | |  |  |
 Nexus 6 |  |  |  |  
 
 ### Database migrations test
-Platform | SQLite 1.2 -> SQLCipher 1.2 | ForestDB 1.2 -> ForestDB (Encryption) | SQLCipher 1.2 -> SQLLite 1.2 | ForestDB (Encryption) 1.2 -> ForestDB |
+Platform | SQLite 1.2 -> SQLCipher 1.2 | ForestDB 1.2 -> ForestDB (Encryption) | SQLCipher 1.2 -> SQLite 1.2 | ForestDB (Encryption) 1.2 -> ForestDB |
 -------- | -------- | -------- | -------- | -------- 
 Nexus 9 (64bit) | |  |  |  
 Nexus 6 |  |  |  | 
