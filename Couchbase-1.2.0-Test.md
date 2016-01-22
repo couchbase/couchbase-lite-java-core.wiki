@@ -45,6 +45,12 @@ Platform | SQLite 1.1 -> SQLite  1.2 | SQLite 1.1 -> ForestDB 1.2 | SQLite 1.2 -
 Nexus 9 (64bit) | |  |  |  
 Nexus 6 |  |  |  |  
 
+### Database migrations test
+Platform | SQLite 1.2 -> SQLCipher 1.2 | ForestDB 1.2 -> ForestDB (Encryption) | SQLCipher 1.2 -> SQLLite 1.2 | ForestDB (Encryption) 1.2 -> ForestDB |
+-------- | -------- | -------- | -------- | -------- 
+Nexus 9 (64bit) | |  |  |  
+Nexus 6 |  |  |  | 
+
 ## Android GrocerySync Test
 ### Replication Test against Sync Gateway v1.2.0
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption | SQLite 1.1.0
