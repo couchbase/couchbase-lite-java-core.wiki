@@ -53,7 +53,7 @@ Nexus 9 (64bit) | |  |  |
 ### Database upgrade test
 Platform | SQLite 1.2 -> SQLCipher 1.2 | ForestDB 1.2 -> ForestDB (Encryption) | SQLCipher 1.2 -> SQLite 1.2 | ForestDB (Encryption) 1.2 -> ForestDB |
 -------- | -------- | -------- | -------- | -------- 
-Genymotion Emulator | NOT SUPPORTED |  | NOT SUPPORTED |  
+Genymotion Emulator | NOT SUPPORTED | NOT SUPPORTED | NOT SUPPORTED |  
 
 NOTE: Upgrade from non-encrypted database to encrypted database is not supported.
 
