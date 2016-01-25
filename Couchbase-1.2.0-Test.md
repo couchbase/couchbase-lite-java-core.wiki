@@ -56,9 +56,3 @@ Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with 
 -------- | -------- | -------- | -------- | -------- | --------  | -------- | --------
 Nexus 9 (64bit) | PASS |  |  |  |    |  | 
 
-### Database upgrade test
-Platform | SQLite 1.1 -> SQLite  1.2 | SQLite 1.1 -> ForestDB 1.2 | SQLite 1.2 -> ForestDB 1.2 | ForestDB 1.2 -> SQLite 1.2 (Not Allow) 
--------- | -------- | -------- | -------- | -------- 
-Nexus 9 (64bit) | |  |  |  
-
-NOTE: Upgrade from non-encrypted database to encrypted database is not supported.
