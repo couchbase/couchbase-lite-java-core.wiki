@@ -37,29 +37,28 @@ Windows Server 2012 R2 | PASS | PASS | PASS |  JDK 1.8.0 ReplicationTest.testExc
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption | SQLite 1.1.0
 -------- | -------- | -------- | -------- | -------- | --------  | -------- | --------
 Nexus 9 (64bit) | PASS |  |  |  |    |  | 
-Nexus 6 |  |  |  |  |    |  | 
 
 ### Database upgrade test
 Platform | SQLite 1.1 -> SQLite  1.2 | SQLite 1.1 -> ForestDB 1.2 | SQLite 1.2 -> ForestDB 1.2 | ForestDB 1.2 -> SQLite 1.2 (Not Allow) 
 -------- | -------- | -------- | -------- | -------- 
 Nexus 9 (64bit) | |  |  |  
-Nexus 6 |  |  |  |  
 
-### Database migrations test
+### Database upgrade test
 Platform | SQLite 1.2 -> SQLCipher 1.2 | ForestDB 1.2 -> ForestDB (Encryption) | SQLCipher 1.2 -> SQLite 1.2 | ForestDB (Encryption) 1.2 -> ForestDB |
 -------- | -------- | -------- | -------- | -------- 
 Nexus 9 (64bit) | |  |  |  
-Nexus 6 |  |  |  | 
+
+NOTE: Upgrade from non-encrypted database to encrypted database is not supported.
 
 ## Android GrocerySync Test
 ### Replication Test against Sync Gateway v1.2.0
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption | SQLite 1.1.0
 -------- | -------- | -------- | -------- | -------- | --------  | -------- | --------
 Nexus 9 (64bit) | PASS |  |  |  |    |  | 
-Nexus 6 |  |  |  |  |    |  | 
 
 ### Database upgrade test
 Platform | SQLite 1.1 -> SQLite  1.2 | SQLite 1.1 -> ForestDB 1.2 | SQLite 1.2 -> ForestDB 1.2 | ForestDB 1.2 -> SQLite 1.2 (Not Allow) 
 -------- | -------- | -------- | -------- | -------- 
 Nexus 9 (64bit) | |  |  |  
-Nexus 6 |  |  |  |  
+
+NOTE: Upgrade from non-encrypted database to encrypted database is not supported.
