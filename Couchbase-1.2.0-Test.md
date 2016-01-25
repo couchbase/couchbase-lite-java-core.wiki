@@ -48,7 +48,7 @@ Nexus 9 (64bit) | PASS |  |  |  |    |  |
 ### Database upgrade test
 Platform | SQLite 1.1 -> SQLite  1.2 | SQLite 1.1 -> ForestDB 1.2 | SQLite 1.2 -> ForestDB 1.2 | ForestDB 1.2 -> SQLite 1.2 (Not Allow) 
 -------- | -------- | -------- | -------- | -------- 
-Nexus 9 (64bit) | |  |  |  
+Genymotion Emulator | |  |  |  NOT SUPPORTED
 
 ### Database upgrade test
 Platform | SQLite 1.2 -> SQLCipher 1.2 | ForestDB 1.2 -> ForestDB (Encryption) | SQLCipher 1.2 -> SQLite 1.2 | ForestDB (Encryption) 1.2 -> ForestDB |
