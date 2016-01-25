@@ -1,3 +1,10 @@
+
+## Android Functional Test
+https://github.com/couchbase/couchbase-lite-java-core/issues/908#issue-125718509
+
+## Android/Java 1.2 zip file distribution
+https://github.com/couchbase/couchbase-lite-java-core/issues/938
+
 ## Unit Test
 ### Android (real device)
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | Notes
@@ -46,7 +53,7 @@ Nexus 9 (64bit) | |  |  |
 ### Database upgrade test
 Platform | SQLite 1.2 -> SQLCipher 1.2 | ForestDB 1.2 -> ForestDB (Encryption) | SQLCipher 1.2 -> SQLite 1.2 | ForestDB (Encryption) 1.2 -> ForestDB |
 -------- | -------- | -------- | -------- | -------- 
-Nexus 9 (64bit) | |  |  |  
+Genymotion Emulator | |  |  |  
 
 NOTE: Upgrade from non-encrypted database to encrypted database is not supported.
 
