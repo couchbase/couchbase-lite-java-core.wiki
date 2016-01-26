@@ -43,7 +43,7 @@ Windows Server 2012 R2 | PASS | PASS | PASS |  JDK 1.8.0 ReplicationTest.testExc
 ### Replication Test against Sync Gateway v1.2.0
 Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption | SQLite 1.1.0
 -------- | -------- | -------- | -------- | -------- | --------  | -------- | --------
-Nexus 9 (64bit) | PASS | PASS |  |  |    |  | PASS
+Nexus 9 (64bit) | PASS | PASS |  |  |    |  PASS
 
 ### Database upgrade test
 Platform | SQLite 1.1 -> SQLite  1.2 | SQLite 1.1 -> ForestDB 1.2 | SQLite 1.2 -> ForestDB 1.2 | ForestDB 1.2 -> SQLite 1.2 (Not Allow) 
