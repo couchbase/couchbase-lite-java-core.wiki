@@ -57,8 +57,3 @@ Genymotion Emulator | NOT SUPPORTED | NOT SUPPORTED | NOT SUPPORTED | NOT SUPPOR
 
 NOTE: Upgrade from non-encrypted database to encrypted database is not supported.
 
-## Android GrocerySync Test
-### Replication Test against Sync Gateway v1.2.0
-Platform | System SQLite | Custom SQLite | SQLCipher | ForestDB | ForestDB with Encryption | SQLite 1.1.0
--------- | -------- | -------- | -------- | -------- | --------  | -------- | --------
-Nexus 9 (64bit) | PASS |  |  |  |    |  | 
