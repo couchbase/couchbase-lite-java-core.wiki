@@ -25,22 +25,22 @@ ForestDB
 
 |Test                    |Parameters                       |1.2.1 (ms)         |1.3.0 (ms)         |1.3.1 (ms)         |
 |------------------------|---------------------------------|-------------------|-------------------|-------------------|
-|Test01_CreateDocs       |dz=1000, nd=1000                 |659                |802                |802                |
-|Test02_CreateDocsNoTrans|dz=1000, nd=1000                 |8000               |6626               |802                |
-|Test03_ReadDocs         |dz=1000, nd=1000                 |322                |297                |802                |
-|Test04_CreateAttachments|az=500000, nd=100                |2486               |2712               |802                |
-|Test05_ReadAttachments  |az=500000, nd=100                |1050               |977                |802                |
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1127               |1376               |802                |
-|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1833               |1278               |802                |
-|Test08_DocRevisions     |dz=100, nu=25                    |19968              |16341              |802                |
-|Test09_LoadDB           |dz=1000, nu=1000, nr=5           |252                |273                |802                |
-|Test10_DeleteDB         |dz=1000, nd=1000                 |18                 |10                 |802                |
-|Test11_DeleteDocs       |dz=1000, nd=1000                 |4950               |8680               |802                |
-|Test12_IndexView        |nd=1000                          |359                |459                |802                |
-|Test13_QueryView        |nd=1000                          |63                 |94                 |802                |
-|Test14_ReduceView       |nd=1000                          |89                 |105                |802                |
-|Test15_AllDocsQuery     |dz=1000, nd=1000                 |110                |81                 |802                |
-|Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|590                |844                |802                |
+|Test01_CreateDocs       |dz=1000, nd=1000                 |659                |802                |619                |
+|Test02_CreateDocsNoTrans|dz=1000, nd=1000                 |8000               |6626               |7469               |
+|Test03_ReadDocs         |dz=1000, nd=1000                 |322                |297                |254                |
+|Test04_CreateAttachments|az=500000, nd=100                |2486               |2712               |2675               |
+|Test05_ReadAttachments  |az=500000, nd=100                |1050               |977                |971                |
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1127               |1376               |2162               |
+|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1833               |1278               |2859               |
+|Test08_DocRevisions     |dz=100, nu=25                    |19968              |16341              |19086              |
+|Test09_LoadDB           |dz=1000, nu=1000, nr=5           |252                |273                |186                |
+|Test10_DeleteDB         |dz=1000, nd=1000                 |18                 |10                 |18                 |
+|Test11_DeleteDocs       |dz=1000, nd=1000                 |4950               |8680               |6875               |
+|Test12_IndexView        |nd=1000                          |359                |459                |252                |
+|Test13_QueryView        |nd=1000                          |63                 |94                 |59                 |
+|Test14_ReduceView       |nd=1000                          |89                 |105                |134                |
+|Test15_AllDocsQuery     |dz=1000, nd=1000                 |110                |81                 |73                 |
+|Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|590                |844                |498                |
 
 ###Note
 - Device: Nexus 6 with Android 6.0.1
