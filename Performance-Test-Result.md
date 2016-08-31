@@ -9,7 +9,7 @@ SQLite
 |Test03_ReadDocs         |dz=1000, nd=1000                 |750                |808                |778                |
 |Test04_CreateAttachments|az=500000, nd=100                |2731               |2688               |2800               |
 |Test05_ReadAttachments  |az=500000, nd=100                |966                |978                |1084               |
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |11496              |1917(1151/1207)    |3345               |
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |11496              |1917(1151/1246)    |3345               |
 |Test07_PullReplication  |dz=1000, az=0, nd=1000           |1636               |~~1571(1363)~~     |5552               |
 |Test08_DocRevisions     |dz=100, nu=25                    |16277              |20083              |20915              |
 |Test09_LoadDB           |dz=1000, nu=1000, nr=5           |48                 |116                |116                |
