@@ -11,7 +11,7 @@ SQLite
 |Test05_ReadAttachments  |az=500000, nd=100                |514 (966)          |507 (978)          |
 |Test06_PushReplication  |dz=1000, az=0, nd=1000           |4427 (11496)       |1421 (1917)        |
 |Test07_PullReplication  |dz=1000, az=0, nd=1000           |1557 (1636)        |1206 (1571)        |
-|Test08_DocRevisions     |dz=100, nu=25                    |17969 (16277)      |16447 (20083)      |
+|Test08_DocRevisions     |dz=100, nu=25                    |17969(16277)      |16447 (20083)      |
 |Test09_LoadDB           |dz=1000, nu=1000, nr=5           |49 (48)            |54 (116)           |
 |Test10_DeleteDB         |dz=1000, nd=1000                 |5 (9)              |10 (11)            |
 |Test11_DeleteDocs       |dz=1000, nd=1000                 |7843 (8749)        |7588 (10536)       |
