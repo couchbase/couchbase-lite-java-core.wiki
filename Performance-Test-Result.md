@@ -43,8 +43,8 @@ ForestDB
 |Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|415 (590)     |415 (844)     |
 
 ###Note
-- All tests ran on an Nexus 6P with Android 6.0.1
-- Number in () is measured by using Nexus 6 with Android 6.0.1 CBL Android Build: 1.3.0-43
+- v1.2.1/1.3.0: All tests ran on an Nexus 6P with Android 6.0.1
+- Number in () is measured by using Nexus 6 with Android 6.0.1
 
 ###Parameters
 - dz=doc size
