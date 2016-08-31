@@ -30,7 +30,7 @@ ForestDB
 |Test03_ReadDocs         |dz=1000, nd=1000                 |322                |297                |254                |
 |Test04_CreateAttachments|az=500000, nd=100                |2486               |2712               |2675               |
 |Test05_ReadAttachments  |az=500000, nd=100                |1050               |977                |971                |
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1127               |1376( 1385)        |2162               |
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1127               |1376( 1385)        |1179               |
 |Test07_PullReplication  |dz=1000, az=0, nd=1000           |1833               |~~1278(1357)~~     |2859               |
 |Test08_DocRevisions     |dz=100, nu=25                    |19968              |16341              |19086              |
 |Test09_LoadDB           |dz=1000, nu=1000, nr=5           |252                |273                |186                |
