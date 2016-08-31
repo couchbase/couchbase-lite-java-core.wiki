@@ -9,8 +9,8 @@ SQLite
 |Test03_ReadDocs         |dz=1000, nd=1000                 |750                |808                |778                |
 |Test04_CreateAttachments|az=500000, nd=100                |2731               |2688               |2800               |
 |Test05_ReadAttachments  |az=500000, nd=100                |966                |978                |1084               |
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |11496              |1917(1151)         |3345               |
-|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1636               |~~1571(1363)~~         |5552               |
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |11496              |1917(1151/1207)    |3345               |
+|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1636               |~~1571(1363)~~     |5552               |
 |Test08_DocRevisions     |dz=100, nu=25                    |16277              |20083              |20915              |
 |Test09_LoadDB           |dz=1000, nu=1000, nr=5           |48                 |116                |116                |
 |Test10_DeleteDB         |dz=1000, nd=1000                 |9                  |11                 |14                 |
@@ -30,8 +30,8 @@ ForestDB
 |Test03_ReadDocs         |dz=1000, nd=1000                 |322                |297                |254                |
 |Test04_CreateAttachments|az=500000, nd=100                |2486               |2712               |2675               |
 |Test05_ReadAttachments  |az=500000, nd=100                |1050               |977                |971                |
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1127               |1376(1354)         |2162               |
-|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1833               |~~1278(1357)~~         |2859               |
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1127               |1376(1354/1719)    |2162               |
+|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1833               |~~1278(1357)~~     |2859               |
 |Test08_DocRevisions     |dz=100, nu=25                    |19968              |16341              |19086              |
 |Test09_LoadDB           |dz=1000, nu=1000, nr=5           |252                |273                |186                |
 |Test10_DeleteDB         |dz=1000, nd=1000                 |18                 |10                 |18                 |
